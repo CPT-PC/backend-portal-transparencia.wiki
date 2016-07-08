@@ -11,16 +11,21 @@ Avaliações realizadas sobre os portais existentes
 * GODI: http://index.okfn.org/place/brazil/
 * ... 
 
-
 Iniciativas de formalização de requisitos de portais da transparência do Brasil
 
 Ferramentas mais utilizadas nos portais da transparência:
 * [CKAN](http://www.ckan.org) - plataforma de software para publicação de dados abertos.
 * LexML - padrão brasileiro e portal para publicação de dados legislativos e jurídicos.
-* 
+* ...
 
 Recursos de apoio:
 * padrões a serem respeitados pelos portais: ePING, W3C.
 * Transparência nas normas http://www.lexml.gov.br/
 * Diários oficiais: http://www.imprensaoficial.com.br/ etc.
 * ...
+
+Iniciativas independentes que também servem de referência:
+* http://gastosabertos.org/ (ver projeto)
+* http://fiscalizeagora.org/ (interface e projeto)
+* ...
+
