@@ -37,3 +37,34 @@ Legenda: setas representam fluxos no HTTP, exceto entre blocos violeta, onde há
 
 ### Visão MVC das APIs
 ![](https://raw.githubusercontent.com/CPT-PC/backend-portal-transparencia/master/assets/rfc02-img05-mvc.png)
+
+## DECISÕES E OUTRAS CONVENÇÕES
+Sugestão do Jaime, baseada no [blog do open-contracting.org de 2016/06/30, "Getting your data together: routes towards an OCDS API"](http://www.open-contracting.org/2016/06/30/getting-data-together-routes-towards-ocds-api)...
+Seriam duas formas distintas de perceber a arquitetura:
+
+* *back-end* se comunicando com *front-end*;
+
+* *back-end* e *front-end* se comunicando através de um *middleware*.
+
+Figuras:
+
+(1) Direct publication from live systems
+
+![](http://www.open-contracting.org/wp-content/uploads/2016/06/directPublication-e1467294942485.png)
+
+(2) Separate OCDS datastore, pull and convert
+
+
+![](http://www.open-contracting.org/wp-content/uploads/2016/06/pullAndConvert-e1467298731220.png)
+
+
+(2.5) Separate OCDS datastore, convert and push
+
+![](http://www.open-contracting.org/wp-content/uploads/2016/06/convertAndPush-e1467298769525.png)
+
+
+(3) Separate OCDS datastore, manual import
+
+![](http://www.open-contracting.org/wp-content/uploads/2016/06/manualImport-e1467298804395.png)
+
+
