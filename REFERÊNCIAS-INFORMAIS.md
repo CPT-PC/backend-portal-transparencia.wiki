@@ -29,3 +29,6 @@ Iniciativas independentes que também servem de referência:
 * http://fiscalizeagora.org/ (interface e projeto)
 * ...
 
+Outros subsídios:
+* [estudo da ANPEC sobre "CORRUPÇÃO E INEFICIÊNCIA NO BRASIL: UMA ANÁLISE DE EQUILÍBRIO GERAL"](https://www.anpec.org.br/encontro/2013/files_I/i6-8233f5d8229f44dee81e3daa9d49b3d9.pdf)
+* ...
